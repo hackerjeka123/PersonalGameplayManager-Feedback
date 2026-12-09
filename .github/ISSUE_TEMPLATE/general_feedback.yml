@@ -1,0 +1,38 @@
+name: General feedback
+description: Share feedback or ask a question that is not a bug report or feature request.
+title: "[Feedback]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for general feedback, usability observations, translation notes, and questions.
+        For reproducible errors, please use the Bug report form.
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options:
+        - Usability / interface
+        - Localization / translation
+        - Documentation
+        - Compatibility
+        - Balance / gameplay
+        - General question
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: Your feedback
+      description: Tell us what worked well, what was confusing, or what could be improved.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: PGM version (optional)
+      placeholder: 2.0.0
+    validations:
+      required: false

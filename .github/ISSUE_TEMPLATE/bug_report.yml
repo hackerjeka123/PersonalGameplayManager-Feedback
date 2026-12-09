@@ -1,0 +1,91 @@
+name: Bug report
+description: Report a reproducible problem with Personal Gameplay Manager.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem! Please search existing issues first.
+        Do not include passwords, tokens, private account details, or unredacted personal information.
+  - type: input
+    id: pgm-version
+    attributes:
+      label: Personal Gameplay Manager version
+      description: Example: 2.0.0
+      placeholder: 2.0.0
+    validations:
+      required: true
+  - type: input
+    id: eclipse-version
+    attributes:
+      label: Project Eclipse / game version
+      description: Include the version shown by your game or mod loader.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected section
+      options:
+        - Combat Manager
+        - Economy Manager
+        - Challenge Manager
+        - Profiles
+        - Vanilla Mode
+        - Language / localization
+        - Titan Gear Set
+        - Installation / loading
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: settings
+    attributes:
+      label: Relevant settings
+      description: Which toggles, multipliers, profile, and language were active?
+      placeholder: Describe the settings used when the issue happened.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Provide clear steps so the maintainer can reproduce the issue.
+      placeholder: |
+        1. Open ...
+        2. Enable ...
+        3. Start ...
+        4. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or error excerpts (optional)
+      description: Redact usernames, local paths, account data, and unrelated personal information before attaching anything.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I checked that a similar issue has not already been reported.
+          required: true
+        - label: I included the relevant mod/game versions and reproduction steps.
+          required: true
+        - label: I removed sensitive or personal information from attachments.
+          required: true
